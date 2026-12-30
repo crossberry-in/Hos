@@ -49,10 +49,10 @@ jobs:
         run: |
           echo "::error::请从 dsh-v* tag 运行，或在 release 里填写要切到的 tag。"
           exit 1
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7
         with:
           ref: refs/tags/${{ env.RELEASE }}
           path: release-source
@@ -76,10 +76,10 @@ jobs:
       queue: max
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7
         with:
           ref: refs/tags/${{ env.RELEASE }}
           path: release-source

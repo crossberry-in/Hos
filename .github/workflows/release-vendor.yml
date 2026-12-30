@@ -47,7 +47,7 @@ jobs:
         || 'dsh-ubuntu-24-04-8core' }}
     steps:
       # One commit is enough: the release steps read the working tree, not Git history or tags.
-      - uses: actions/checkout@v7.0.1
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 1
           persist-credentials: false
